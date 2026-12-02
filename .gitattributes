@@ -1,0 +1,2 @@
+model/手写数字识别.pkl filter=lfs diff=lfs merge=lfs -text
+data/databases_csv/手写数字识别.csv filter=lfs diff=lfs merge=lfs -text
